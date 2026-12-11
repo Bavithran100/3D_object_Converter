@@ -1,0 +1,14 @@
+# Secrets & environment
+.env
+server/.env
+
+# Python
+__pycache__/
+*.py[cod]
+server/.venv/
+server/storage/
+
+# Node / Vite
+client/node_modules/
+client/dist/
+.vite/
